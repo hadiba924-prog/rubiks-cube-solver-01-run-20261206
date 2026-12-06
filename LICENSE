@@ -1,3 +1,4 @@
+SPDX-License-Identifier: MIT
 MIT License — Rubik's Cube solver entry for the make.fun bounty
 "Build the best Rubik's Cube solver, 6 December 2026" (rubiks-cube-solver-01-run-20261206).
 Original work by Aldi Sopa; the solver is implemented from scratch.
